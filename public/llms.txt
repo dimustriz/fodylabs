@@ -1,0 +1,9 @@
+# Fody Labs
+
+> Fody Labs builds and operates a family of products and platforms — Rent Workflow, FodyPay, Radioller, LinkLasso and more.
+
+## Company
+
+- [About](https://fodylabs.com/about/): who we are and what we do.
+- [Work](https://fodylabs.com/work/): our products and platforms.
+- [Contact](https://fodylabs.com/contact/): how to reach us.
