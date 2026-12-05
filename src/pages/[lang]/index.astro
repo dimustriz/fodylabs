@@ -61,6 +61,28 @@ const i = t(lang);
     </div>
   </section>
 
+  <!-- Productivity tools -->
+  <section class="section" style="padding-top: 3rem; padding-bottom: 3rem;">
+    <p class="section-label">{i.home.toolsLabel}</p>
+    <h2 class="section-title">{i.home.toolsTitle}</h2>
+    <p class="section-desc">{i.home.toolsDesc}</p>
+
+    <div class="grid-2" style="margin-top: 2.5rem;">
+      <a class="card card-link" href="https://linklasso.fodylabs.com" target="_blank" rel="noopener">
+        <div class="card-icon">🔗</div>
+        <h3 class="card-title">LinkLasso</h3>
+        <p class="card-for">{i.home.lassoFor}</p>
+        <p class="card-value">{i.home.lassoValue}</p>
+      </a>
+      <a class="card card-link" href="https://shot.fodylabs.com" target="_blank" rel="noopener">
+        <div class="card-icon">📸</div>
+        <h3 class="card-title">FodyShot</h3>
+        <p class="card-for">{i.home.shotFor}</p>
+        <p class="card-value">{i.home.shotValue}</p>
+      </a>
+    </div>
+  </section>
+
   <!-- Trust -->
   <section class="stats-section">
     <div class="section">
@@ -76,7 +98,7 @@ const i = t(lang);
           <span class="stat-label">{i.home.statPlatforms}</span>
         </div>
         <div class="stat">
-          <span class="stat-number">4</span>
+          <span class="stat-number">6</span>
           <span class="stat-label">{i.home.statProducts}</span>
         </div>
       </div>
@@ -201,6 +223,18 @@ const i = t(lang);
 
   @media (max-width: 640px) {
     .grid-4 {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 640px) {
+    .grid-2 {
       grid-template-columns: 1fr;
     }
   }

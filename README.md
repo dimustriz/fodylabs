@@ -1,6 +1,6 @@
 # Fody Labs — fodylabs.com
 
-Corporate site for Fody Labs (Rent Workflow, FodyPay, Radioller, LinkLasso, …).
+Corporate site for Fody Labs (Rent Workflow, FodyPay, Radioller, LinkLasso, FodyShot, …).
 Static [Astro](https://astro.build) build + `@astrojs/sitemap`.
 Locales: `en` (default) + `de`, `ru`, `uk`, `es`, `it`, `fr`.
 
