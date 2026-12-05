@@ -73,7 +73,7 @@
     "intro": "Since the late 1990s we&rsquo;ve been shipping production software &mdash; from COM/ActiveX components to modern cross-platform mobile apps.",
     "storyTitle": "Our Story",
     "storyP1": "Fody Labs started as a one-person consultancy and grew into a focused engineering studio. Over 25+ years we&rsquo;ve worked with startups, enterprises, and everything in between &mdash; always hands-on, always code-first.",
-    "storyP2": "Today we specialize in .NET MAUI and Flutter mobile development, building apps that feel native on every platform while sharing a single codebase. We combine deep platform knowledge with modern AI tooling to ship faster without cutting corners.",
+    "storyP2": "Today we specialize in .NET MAUI and Flutter mobile development, building apps that feel native on every platform while sharing a single codebase. We combine deep platform knowledge with modern AI tooling to ship faster without cutting corners. We also build our own browser extensions and desktop utilities — LinkLasso for link research and FodyShot for screenshots — applying the same cross-platform, local-first engineering.",
     "howTitle": "How We Work",
     "value1Title": "Code-First",
     "value1Desc": "We write code, review code, and ship code. No committees, no slide decks.",

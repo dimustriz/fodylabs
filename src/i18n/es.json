@@ -73,7 +73,7 @@
     "intro": "Desde finales de los 90 desarrollamos software en producción &mdash; desde componentes COM/ActiveX hasta aplicaciones móviles multiplataforma.",
     "storyTitle": "Nuestra historia",
     "storyP1": "Fody Labs nació como una consultoría individual y creció hasta convertirse en un estudio de ingeniería consolidado. En más de 25 años hemos trabajado con startups y grandes empresas &mdash; siempre con visión tecnológica, siempre orientados al resultado.",
-    "storyP2": "Hoy nos especializamos en desarrollo móvil con .NET MAUI y Flutter, creando aplicaciones con apariencia y comportamiento nativos en cada plataforma, compartiendo una única base de código. Combinamos un conocimiento profundo de las plataformas con herramientas de IA modernas para entregar más rápido sin sacrificar calidad.",
+    "storyP2": "Hoy nos especializamos en desarrollo móvil con .NET MAUI y Flutter, creando aplicaciones con apariencia y comportamiento nativos en cada plataforma, compartiendo una única base de código. Combinamos un conocimiento profundo de las plataformas con herramientas de IA modernas para entregar más rápido sin sacrificar calidad. También creamos nuestras propias extensiones de navegador y utilidades de escritorio — LinkLasso para investigar enlaces y FodyShot para capturas — aplicando la misma ingeniería multiplataforma y local.",
     "howTitle": "Cómo trabajamos",
     "value1Title": "El código primero",
     "value1Desc": "Escribimos, revisamos y entregamos código. Sin comités, sin presentaciones.",
